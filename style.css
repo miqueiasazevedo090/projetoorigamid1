@@ -1,0 +1,23 @@
+#intro {
+    color: gold;
+}
+
+.codigo {
+    color: rgb(252, 100, 100);
+}
+
+.design {
+    color: red;
+}
+
+.azul {
+    color: blue;
+}
+
+.underline {
+    text-decoration: underline;
+}
+
+.grande {
+    font-size: 2em;
+}
